@@ -1,0 +1,9 @@
+expert,alternative,criterion,value
+Expert 1,AWS,Ціна,8
+Expert 2,AWS,Ціна,7
+Expert 1,AWS,Продуктивність,9
+Expert 2,AWS,Продуктивність,8
+Expert 1,Azure,Ціна,7
+Expert 2,Azure,Ціна,6
+Expert 1,Azure,Продуктивність,8
+Expert 2,Azure,Продуктивність,8

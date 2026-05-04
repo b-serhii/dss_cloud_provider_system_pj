@@ -1,0 +1,16 @@
+<h2>Матриця</h2>
+<table>
+    <tr>
+        <th>Альтернатива</th>
+        {% for c in crits %}<th>{{c.name}}</th>{% endfor %}
+    </tr>
+
+    {% for row in matrix %}
+    <tr>
+        <td>{{row.name}}</td>
+        {% for v in row.values %}
+        <td>{{v}}</td>
+        {% endfor %}
+    </tr>
+    {% endfor %}
+</table>

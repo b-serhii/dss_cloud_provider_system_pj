@@ -1,0 +1,7 @@
+voter,criterion,rank,points,approved
+User 1,Ціна,1,5,true
+User 1,Продуктивність,2,4,true
+User 1,Надійність,3,3,false
+User 2,Продуктивність,1,5,true
+User 2,Надійність,2,4,true
+User 2,Ціна,3,3,true
